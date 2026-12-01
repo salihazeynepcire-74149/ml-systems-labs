@@ -1,0 +1,35 @@
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                                                   Name    Self CPU %      Self CPU   CPU total %     CPU total  CPU time avg       CPU Mem  Self CPU Mem    # of Calls  Total MFLOPs  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+                             aten::convolution_backward        34.79%     153.423ms        39.42%     173.834ms       4.346ms      23.78 MB      -4.12 MB            40            --  
+                      aten::_nnpack_spatial_convolution        12.15%      53.574ms        13.54%      59.708ms       1.493ms     137.81 MB           0 B            40            --  
+enumerate(DataLoader)#_SingleProcessDataLoaderIter._...        11.66%      51.412ms        19.80%      87.335ms       4.367ms       3.84 MB     -11.50 MB            20            --  
+                          aten::max_pool2d_with_indices         7.09%      31.278ms         7.09%      31.278ms     781.944us     103.36 MB     103.36 MB            40            --  
+                                            aten::fill_         3.75%      16.523ms         3.75%      16.523ms       1.460us           0 B           0 B         11320            --  
+                               aten::threshold_backward         2.28%      10.064ms         2.28%      10.064ms     167.728us     138.44 MB     138.44 MB            60            --  
+                                              aten::sum         2.18%       9.603ms         2.54%      11.206ms       4.310us     370.78 KB     370.78 KB          2600            --  
+                                       aten::bernoulli_         2.04%       8.982ms         2.04%       8.982ms     449.081us           0 B           0 B            20            --  
+                                          training_step         1.79%       7.876ms        80.20%     353.699ms      17.685ms       1.19 MB     -11.53 MB            20            --  
+                                           aten::select         1.56%       6.880ms         2.01%       8.850ms       0.988us           0 B           0 B          8960            --  
+     autograd::engine::evaluate_function: ReluBackward0         1.45%       6.399ms         3.77%      16.623ms     277.043us    -138.44 MB    -276.88 MB            60            --  
+                               Optimizer.step#Adam.step         1.30%       5.750ms         3.79%      16.707ms     835.341us           0 B     -47.78 MB            20            --  
+                 aten::max_pool2d_with_indices_backward         1.22%       5.393ms         2.68%      11.812ms     295.288us     137.81 MB     137.81 MB            40            --  
+                                            aten::addmm         0.98%       4.337ms         1.02%       4.512ms     112.798us     690.00 KB     690.00 KB            40       773.980  
+                                               aten::mm         0.98%       4.316ms         0.98%       4.326ms      54.075us      35.18 MB      35.18 MB            80      1547.960  
+                                    aten::empty_strided         0.97%       4.260ms         1.35%       5.959ms       1.024us      19.15 MB      19.15 MB          5820            --  
+                                         aten::_to_copy         0.96%       4.233ms         2.23%       9.813ms       2.181us       3.84 MB           0 B          4500            --  
+                                              aten::div         0.95%       4.179ms         1.61%       7.091ms       4.924us      27.72 MB      27.71 MB          1440            --  
+                                       aten::as_strided         0.73%       3.211ms         0.73%       3.211ms       0.246us           0 B           0 B         13060            --  
+                                       aten::clamp_min_         0.60%       2.640ms         0.60%       2.640ms      43.992us           0 B           0 B            60            --  
+                                            aten::copy_         0.58%       2.550ms         0.58%       2.550ms       0.359us           0 B           0 B          7100            --  
+                                             aten::view         0.56%       2.471ms         0.56%       2.471ms       0.473us           0 B           0 B          5220            --  
+autograd::engine::evaluate_function: ConvolutionBack...         0.55%       2.423ms        40.00%     176.430ms       4.411ms    -137.00 MB    -160.78 MB            40            --  
+                                               aten::eq         0.55%       2.422ms         1.14%       5.014ms       3.917us       1.25 KB      -3.75 KB          1280            --  
+                                              aten::mul         0.53%       2.323ms         0.53%       2.323ms      58.070us      22.97 MB      22.97 MB            40         6.021  
+                                             aten::add_         0.52%       2.309ms         0.69%       3.051ms       1.059us           0 B      -1.25 KB          2880            --  
+                                            aten::empty         0.47%       2.080ms         2.11%       9.318ms       3.328us     161.61 MB     161.61 MB          2800            --  
+autograd::engine::evaluate_function: MaxPool2DWithIn...         0.46%       2.008ms         3.24%      14.271ms     356.776us      34.45 MB    -103.36 MB            40            --  
+                                               aten::to         0.43%       1.886ms         2.65%      11.700ms       1.211us       3.84 MB           0 B          9660            --  
+                                              aten::any         0.41%       1.815ms         0.72%       3.173ms       2.479us       1.25 KB       1.25 KB          1280            --  
+-------------------------------------------------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  ------------  
+Self CPU time total: 441.034ms

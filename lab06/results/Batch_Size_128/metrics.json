@@ -1,0 +1,18 @@
+{
+    "experiment": "Batch_Size_128",
+    "model": "SalihaCNN",
+    "seed": 42,
+    "device": "cpu",
+    "parameters": 313130,
+    "epochs": 5,
+    "batch_size": 128,
+    "optimizer": "Adam",
+    "scheduler": "none",
+    "learning_rate": 0.001,
+    "gradient_accumulation_steps": 1,
+    "best_validation_accuracy": 0.905,
+    "test_accuracy": 0.8982,
+    "test_loss": 0.28050189819335936,
+    "training_duration_seconds": 74.19538983283564,
+    "model_size_bytes": 1255927
+}

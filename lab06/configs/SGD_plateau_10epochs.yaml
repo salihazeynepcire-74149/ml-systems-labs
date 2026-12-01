@@ -1,0 +1,37 @@
+experiment:
+  name: SGD_plateau_10epochs
+  seed: 42
+  device: cpu
+model:
+  name: SalihaCNN
+  in_channels: 1
+  num_classes: 10
+data:
+  dataset: FashionMNIST
+  root: data
+  validation_split: 0.1
+  batch_size: 64
+  num_workers: 0
+  pin_memory: false
+  normalization_mean: 0.5
+  normalization_std: 0.5
+training:
+  epochs: 10
+  learning_rate: 0.01
+  optimizer: SGD
+  weight_decay: 0.0
+  scheduler: plateau
+  gradient_accumulation_steps: 1
+  cpu_threads: 4
+  step_size: 3
+  gamma: 0.5
+checkpoint:
+  directory: checkpoints
+  save_every_epoch: false
+  resume: null
+mlflow:
+  enabled: true
+  tracking_uri: sqlite:///mlflow.db
+  experiment_name: Lab06_74149
+output:
+  directory: results

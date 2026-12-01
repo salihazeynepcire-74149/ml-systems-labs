@@ -1,0 +1,18 @@
+{
+    "experiment": "SGD_cosine_10epochs",
+    "model": "SalihaCNN",
+    "seed": 42,
+    "device": "cpu",
+    "parameters": 313130,
+    "epochs": 10,
+    "batch_size": 64,
+    "optimizer": "SGD",
+    "scheduler": "cosine",
+    "learning_rate": 0.01,
+    "gradient_accumulation_steps": 1,
+    "best_validation_accuracy": 0.9181666666666667,
+    "test_accuracy": 0.9146,
+    "test_loss": 0.23624161150455475,
+    "training_duration_seconds": 147.29932349990122,
+    "model_size_bytes": 1255927
+}

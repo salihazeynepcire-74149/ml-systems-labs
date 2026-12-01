@@ -1,0 +1,18 @@
+{
+    "experiment": "Adam_plateau_10epochs",
+    "model": "SalihaCNN",
+    "seed": 42,
+    "device": "cpu",
+    "parameters": 313130,
+    "epochs": 10,
+    "batch_size": 64,
+    "optimizer": "Adam",
+    "scheduler": "plateau",
+    "learning_rate": 0.001,
+    "gradient_accumulation_steps": 1,
+    "best_validation_accuracy": 0.9233333333333333,
+    "test_accuracy": 0.9201,
+    "test_loss": 0.2368345543384552,
+    "training_duration_seconds": 169.97842120798305,
+    "model_size_bytes": 1255927
+}

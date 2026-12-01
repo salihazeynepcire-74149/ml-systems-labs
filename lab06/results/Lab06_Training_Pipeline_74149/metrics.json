@@ -1,0 +1,18 @@
+{
+    "experiment": "Lab06_Training_Pipeline_74149",
+    "model": "SalihaCNN",
+    "seed": 42,
+    "device": "cpu",
+    "parameters": 313130,
+    "epochs": 5,
+    "batch_size": 64,
+    "optimizer": "Adam",
+    "scheduler": "none",
+    "learning_rate": 0.001,
+    "gradient_accumulation_steps": 1,
+    "best_validation_accuracy": 0.9083333333333333,
+    "test_accuracy": 0.9034,
+    "test_loss": 0.26552769403457643,
+    "training_duration_seconds": 77.34946370800026,
+    "model_size_bytes": 1255927
+}
