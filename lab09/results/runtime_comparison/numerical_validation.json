@@ -1,0 +1,11 @@
+{
+    "sample_index": 892,
+    "true_label": 9,
+    "pytorch_prediction": 9,
+    "onnx_prediction": 9,
+    "prediction_agreement": true,
+    "maximum_absolute_difference": 3.814697265625e-06,
+    "mean_absolute_difference": 1.9311905816721264e-06,
+    "tolerance": 0.0001,
+    "validation_passed": true
+}

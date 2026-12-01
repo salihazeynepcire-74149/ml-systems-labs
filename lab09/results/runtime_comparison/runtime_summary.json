@@ -1,0 +1,19 @@
+{
+    "model": "TeacherCNN",
+    "precision": "FP32",
+    "device": "CPU",
+    "cpu_threads": 1,
+    "sample_index": 892,
+    "batch_size": 1,
+    "warmup_iterations": 10,
+    "measured_iterations_per_round": 100,
+    "rounds": 5,
+    "total_measurements": 1000,
+    "mean_paired_difference_ms": -0.0012659679999999728,
+    "confidence_interval_95_percent": [
+        -0.010990400091255924,
+        0.008458464091255977
+    ],
+    "conclusion": "The confidence interval includes zero. A consistent runtime advantage was not established.",
+    "validation_passed": true
+}

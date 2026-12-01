@@ -1,0 +1,33 @@
+{
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "architecture": "arm64",
+    "processor": "arm",
+    "python_version": "3.11.8",
+    "pytorch_version": "2.15.0",
+    "onnxruntime_version": "1.32.0",
+    "logical_cpu_cores": 8,
+    "physical_cpu_cores": 8,
+    "memory_gib": 8.0,
+    "power_connected": true,
+    "device": "CPU",
+    "precision": "FP32",
+    "seed": 42,
+    "warmup_iterations": 10,
+    "measured_iterations": 100,
+    "rounds": 5,
+    "default_threads": 4,
+    "model": "TeacherCNN",
+    "parameters": 997434,
+    "sample_index": 892,
+    "sample_label": 9,
+    "input_shape": [
+        1,
+        1,
+        28,
+        28
+    ],
+    "output_shape": [
+        1,
+        10
+    ]
+}

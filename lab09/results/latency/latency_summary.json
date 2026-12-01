@@ -1,0 +1,23 @@
+{
+    "mean_ms": 0.30083057799999996,
+    "p50_ms": 0.27854100000000004,
+    "p95_ms": 0.4028853999999999,
+    "p99_ms": 0.4841145799999999,
+    "std_ms": 0.061636168476600785,
+    "min_ms": 0.226625,
+    "max_ms": 0.810208,
+    "throughput_samples_per_second": 3324.1301687091136,
+    "measurements": 500,
+    "model": "TeacherCNN",
+    "precision": "FP32",
+    "device": "CPU",
+    "batch_size": 1,
+    "cpu_threads": 4,
+    "sample_index": 892,
+    "warmup_iterations": 10,
+    "rounds": 5,
+    "mean_model_loading_ms": 6.213633199999999,
+    "mean_first_inference_ms": 3.1681918,
+    "mean_cold_start_ms": 9.381825000000001,
+    "cold_start_scope": "Model loading and first inference within an existing Python process"
+}

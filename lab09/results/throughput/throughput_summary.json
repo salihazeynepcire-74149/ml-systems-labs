@@ -1,0 +1,13 @@
+{
+    "model": "TeacherCNN",
+    "device": "CPU",
+    "precision": "FP32",
+    "cpu_threads": 4,
+    "sample_index": 892,
+    "rounds": 5,
+    "best_batch_size": 128,
+    "maximum_throughput": 8678.879092709132,
+    "baseline_throughput": 2397.669457614656,
+    "maximum_throughput_speedup": 3.6197145795665246,
+    "total_measurements": 4000
+}

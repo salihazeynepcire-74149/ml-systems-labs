@@ -1,0 +1,2 @@
+mean_ms,p50_ms,p95_ms,p99_ms,std_ms,min_ms,max_ms,throughput_samples_per_second,measurements,model,precision,device,batch_size,cpu_threads,sample_index,warmup_iterations,rounds,mean_model_loading_ms,mean_first_inference_ms,mean_cold_start_ms,cold_start_scope
+0.30083057799999996,0.27854100000000004,0.4028853999999999,0.4841145799999999,0.061636168476600785,0.226625,0.810208,3324.1301687091136,500,TeacherCNN,FP32,CPU,1,4,892,10,5,6.213633199999999,3.1681918,9.381825000000001,Model loading and first inference within an existing Python process

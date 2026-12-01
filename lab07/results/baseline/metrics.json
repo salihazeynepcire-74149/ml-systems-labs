@@ -1,0 +1,16 @@
+{
+    "model": "TeacherCNN",
+    "dataset": "FashionMNIST",
+    "parameters": 997434,
+    "epochs": 10,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "seed": 42,
+    "device": "cpu",
+    "cpu_threads": 4,
+    "test_accuracy": 0.923,
+    "test_loss": 0.31193182895183563,
+    "training_duration_seconds": 277.4367277920246,
+    "model_size_bytes": 3994261
+}

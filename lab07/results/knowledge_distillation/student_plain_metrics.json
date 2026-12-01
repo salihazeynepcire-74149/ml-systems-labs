@@ -1,0 +1,15 @@
+{
+    "model": "student_plain",
+    "parameters": 99550,
+    "epochs": 10,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "distillation": false,
+    "temperature": null,
+    "alpha": null,
+    "test_accuracy": 0.9146,
+    "test_loss": 0.24805241718292237,
+    "training_duration_seconds": 114.40627358411439,
+    "model_size_bytes": 402017
+}

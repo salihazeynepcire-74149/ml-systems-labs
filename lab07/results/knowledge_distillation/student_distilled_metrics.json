@@ -1,0 +1,15 @@
+{
+    "model": "student_distilled",
+    "parameters": 99550,
+    "epochs": 10,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "seed": 42,
+    "distillation": true,
+    "temperature": 4.0,
+    "alpha": 0.5,
+    "test_accuracy": 0.9088,
+    "test_loss": 0.35246120879650117,
+    "training_duration_seconds": 200.77695795800537,
+    "model_size_bytes": 402073
+}

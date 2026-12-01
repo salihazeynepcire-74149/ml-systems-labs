@@ -1,0 +1,16 @@
+{
+    "device": "CPU",
+    "precision": "FP32",
+    "cpu_threads": 4,
+    "empirical_compute_peak_gflops": 1317.0167936221237,
+    "best_matrix_size": 512,
+    "maximum_observed_bandwidth_gb_s": 126.7761952422711,
+    "large_vector_bandwidth_gb_s": 61.82017671781773,
+    "published_soc_bandwidth_gb_s": 100.0,
+    "published_cpu_fp32_peak_gflops": null,
+    "empirical_ridge_point_flops_per_byte": 21.303995937018,
+    "total_measurements": 5000,
+    "compute_reference": "Maximum measured FP32 matrix multiplication performance",
+    "memory_reference": "Maximum measured effective bandwidth for working sets of at least 120 MB",
+    "published_bandwidth_source": "https://www.apple.com/newsroom/2022/06/apple-unveils-m2-with-breakthrough-performance-and-capabilities/"
+}
