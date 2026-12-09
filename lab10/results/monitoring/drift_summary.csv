@@ -1,0 +1,3 @@
+reference_samples,current_samples,reference_mean,current_mean,ks_statistic,p_value,threshold,drift_detected,status,scenario,brightness_shift,accuracy,mean_confidence
+1000,200,-0.4223180286496645,-0.40527299956884233,0.044,0.8943428680278723,0.01,False,NORMAL,normal,0.0,0.93,0.9704458583891392
+1000,200,-0.4223180286496645,0.2758625012289849,0.917,3.969929364903169e-160,0.01,True,ALERT,brightness_shift,0.8,0.805,0.8459562911093235

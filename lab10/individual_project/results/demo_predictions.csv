@@ -1,0 +1,6 @@
+actual_class,predicted_class,confidence_percent,inference_ms,total_processing_ms,correct
+galata_kulesi,galata_kulesi,100.00,83.89,196.24,true
+anitkabir,anitkabir,100.00,50.22,129.64,true
+ayasofya,ayasofya,100.00,68.05,135.84,true
+pamukkale,pamukkale,99.95,62.81,72.54,true
+kapadokya_peribacalari,kapadokya_peribacalari,100.00,67.34,131.83,true

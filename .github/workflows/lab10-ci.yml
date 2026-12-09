@@ -1,0 +1,71 @@
+name: Lab 10 ML Systems CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Install CPU PyTorch
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Install dependencies
+        run: |
+          python -m pip install -r lab10/requirements-ci.txt
+          python -m pip install -r lab10/individual_project/requirements.txt
+          python -m pip install certifi
+
+      - name: Check model artifacts
+        run: |
+          test -f lab10/checkpoints/baseline_fp32.pt
+          test -f lab10/individual_project/checkpoints/heritage_baseline.pt
+
+      - name: Verify Fashion-MNIST model
+        working-directory: lab10
+        run: python verify_model.py
+
+      - name: Run Lab 10 tests
+        working-directory: lab10
+        run: |
+          export SSL_CERT_FILE="$(python -m certifi)"
+          export LAB10_REQUEST_LOG="$RUNNER_TEMP/lab10_requests.jsonl"
+          python -m pytest tests/ -v -s --junitxml=results/ci_tests.xml
+
+      - name: Verify Miras AI model
+        working-directory: lab10/individual_project
+        run: python inference.py
+
+      - name: Run Miras AI tests
+        working-directory: lab10/individual_project
+        run: |
+          python -m pytest tests/ -v --junitxml=results/ci_heritage_tests.xml
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lab10-test-results
+          path: |
+            lab10/results/ci_tests.xml
+            lab10/results/regression_results.json
+            lab10/results/model_verification.json
+            lab10/individual_project/results/ci_heritage_tests.xml
+            lab10/individual_project/results/model_verification.json

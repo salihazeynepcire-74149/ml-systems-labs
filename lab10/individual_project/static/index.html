@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miras AI | Cultural Heritage Recognition</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #f5f1e8;
+    color: #233d35;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #173c34;
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header strong {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #e3c88a;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px 35px;
+}
+
+.eyebrow {
+    color: #987437;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 5vw, 54px);
+    margin: 18px 0;
+}
+
+.hero p {
+    color: #65756e;
+    line-height: 1.7;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 16px;
+    max-width: 1050px;
+    margin: 0 auto 30px;
+    padding: 0 20px;
+}
+
+.metric, .panel {
+    background: white;
+    border: 1px solid #e6dfd0;
+    border-radius: 16px;
+    padding: 25px;
+}
+
+.metric { text-align: center; }
+
+.metric strong {
+    display: block;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.metric span {
+    color: #718078;
+    font-size: 13px;
+}
+
+.workspace {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    max-width: 1050px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-top: 0;
+}
+
+.upload {
+    display: block;
+    border: 2px dashed #b5c5b9;
+    background: #f5f8f5;
+    border-radius: 12px;
+    padding: 35px 15px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.upload:hover { border-color: #987437; }
+
+.upload small {
+    display: block;
+    margin-top: 12px;
+    color: #718078;
+}
+
+#preview {
+    width: 100%;
+    max-height: 300px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+button {
+    background: #173c34;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 16px;
+    width: 100%;
+    margin-top: 18px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+#prediction {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    color: #173c34;
+}
+
+#confidence {
+    font-size: 23px;
+    color: #987437;
+    font-weight: bold;
+}
+
+.rank {
+    margin: 20px 0;
+}
+
+.rank-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.track {
+    height: 9px;
+    background: #e9eee9;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bar {
+    height: 100%;
+    background: #34745f;
+    border-radius: 10px;
+}
+
+.muted {
+    color: #718078;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#error {
+    color: #ac3030;
+    font-size: 14px;
+}
+
+.landmarks {
+    max-width: 1050px;
+    margin: 24px auto;
+    padding: 0 20px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.tag {
+    background: #ede8dc;
+    padding: 9px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+footer {
+    background: #173c34;
+    color: #e3c88a;
+    text-align: center;
+    padding: 25px;
+    margin-top: 45px;
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+@media(max-width: 720px) {
+    .workspace { grid-template-columns: 1fr; }
+    header strong { font-size: 24px; }
+    header a { font-size: 12px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <strong>MIRAS AI</strong>
+    <nav>
+        <a href="/docs">API Docs</a>
+        <a href="/model-info">Model Info</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="eyebrow">ARTIFICIAL INTELLIGENCE · CULTURAL HERITAGE</div>
+    <h1>Discover the Stories of Türkiye</h1>
+    <p>
+        Explore Türkiye's historical landmarks through
+        intelligent image recognition.
+        <br>Upload a photograph to discover the model's predictions.
+    </p>
+</section>
+
+<section class="metrics">
+    <div class="metric">
+        <strong id="classCount">—</strong>
+        <span>Historical Landmarks</span>
+    </div>
+    <div class="metric">
+        <strong id="accuracy">—</strong>
+        <span>Baseline Test Accuracy</span>
+    </div>
+    <div class="metric">
+        <strong id="topAccuracy">—</strong>
+        <span>Baseline Top-3 Accuracy</span>
+    </div>
+    <div class="metric">
+        <strong id="modelSize">—</strong>
+        <span>Model Size</span>
+    </div>
+</section>
+
+<main class="workspace">
+
+    <section class="panel">
+        <h2>Upload a Photograph</h2>
+
+        <img id="preview" alt="Uploaded photograph" hidden>
+
+        <label class="upload" for="file">
+            <strong>Choose an image</strong>
+            <small>JPEG or PNG · Maximum 10 MB</small>
+        </label>
+
+        <input id="file" type="file"
+               accept="image/jpeg,image/png" hidden>
+
+        <p id="filename" class="muted">No image selected</p>
+
+        <button id="analyze" disabled>
+            Identify Landmark
+        </button>
+
+        <p id="error" role="alert"></p>
+    </section>
+
+    <section class="panel">
+        <h2>Recognition Results</h2>
+
+        <div id="placeholder" class="muted">
+            Your AI recognition results will appear here.
+        </div>
+
+        <div id="results" hidden>
+            <p class="eyebrow">TOP PREDICTION</p>
+            <div id="prediction"></div>
+            <p id="confidence"></p>
+
+            <h3>Top 3 Predictions</h3>
+
+            <div id="ranking"></div>
+
+            <p id="latency" class="muted"></p>
+
+            <p class="muted">
+                Predictions are limited to the 20 supported
+                landmarks. Confidence is not a guarantee of
+                correctness.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<section class="landmarks">
+    <div class="panel">
+        <h2>Supported Historical Landmarks</h2>
+        <div class="tags" id="classes"></div>
+    </div>
+</section>
+
+<footer>
+    Miras AI — Turkish Cultural Heritage Recognition System
+    <br>
+    Saliha Zeynep Cire | Student ID: 74149
+    <br>
+    Vistula University · Machine Learning · Lab 10
+</footer>
+
+<script>
+const names = {
+    ani_harabeleri: "Ani Harabeleri",
+    anitkabir: "Anıtkabir",
+    aspendos_tiyatrosu: "Aspendos Tiyatrosu",
+    ayasofya: "Ayasofya",
+    bodrum_kalesi: "Bodrum Kalesi",
+    celsus_kutuphanesi: "Celsus Kütüphanesi",
+    dolmabahce_sarayi: "Dolmabahçe Sarayı",
+    galata_kulesi: "Galata Kulesi",
+    gobeklitepe: "Göbeklitepe",
+    ishak_pasa_sarayi: "İshak Paşa Sarayı",
+    kapadokya_peribacalari: "Kapadokya Peribacaları",
+    kiz_kulesi: "Kız Kulesi",
+    mevlana_muzesi: "Mevlana Müzesi",
+    nemrut_dagi: "Nemrut Dağı",
+    ortakoy_camii: "Ortaköy Camii",
+    pamukkale: "Pamukkale",
+    rumeli_hisari: "Rumeli Hisarı",
+    selimiye_camii: "Selimiye Camii",
+    sultanahmet_camii: "Sultanahmet Camii",
+    sumela_manastiri: "Sümela Manastırı"
+};
+
+const $ = id => document.getElementById(id);
+const percent = value => (value * 100).toFixed(2) + "%";
+const displayName = name => names[name] || name;
+
+let selectedFile = null;
+let previewURL = null;
+
+async function initialize() {
+    try {
+        const [infoResponse, classResponse] = await Promise.all([
+            fetch("/model-info"),
+            fetch("/classes")
+        ]);
+
+        if (!infoResponse.ok || !classResponse.ok) {
+            throw new Error("Unable to load model information.");
+        }
+
+        const info = await infoResponse.json();
+        const data = await classResponse.json();
+
+        $("classCount").textContent = info.number_of_classes;
+        $("accuracy").textContent = percent(info.baseline_test_accuracy);
+        $("topAccuracy").textContent = percent(info.baseline_top3_accuracy);
+        $("modelSize").textContent = info.model_size_mb.toFixed(2) + " MB";
+
+        data.classes.forEach(name => {
+            const tag = document.createElement("span");
+            tag.className = "tag";
+            tag.textContent = displayName(name);
+            $("classes").appendChild(tag);
+        });
+
+    } catch (error) {
+        $("error").textContent = error.message;
+    }
+}
+
+$("file").addEventListener("change", event => {
+    const file = event.target.files[0];
+
+    selectedFile = null;
+    $("analyze").disabled = true;
+    $("error").textContent = "";
+    $("results").hidden = true;
+    $("placeholder").hidden = false;
+    $("preview").hidden = true;
+    $("filename").textContent = "No image selected";
+
+    if (previewURL) {
+        URL.revokeObjectURL(previewURL);
+        previewURL = null;
+    }
+
+    if (!file) return;
+
+    if (!["image/jpeg", "image/png"].includes(file.type)) {
+        $("error").textContent = "Please select a JPEG or PNG image.";
+        return;
+    }
+
+    if (file.size > 10 * 1024 * 1024) {
+        $("error").textContent = "Maximum file size is 10 MB.";
+        return;
+    }
+
+    selectedFile = file;
+    previewURL = URL.createObjectURL(file);
+
+    $("preview").src = previewURL;
+    $("preview").hidden = false;
+    $("filename").textContent = file.name;
+    $("analyze").disabled = false;
+});
+
+$("analyze").addEventListener("click", async () => {
+    if (!selectedFile) return;
+
+    $("analyze").disabled = true;
+    $("file").disabled = true;
+    $("analyze").textContent = "Analyzing...";
+    $("error").textContent = "";
+    $("results").hidden = true;
+    $("placeholder").hidden = false;
+
+    const formData = new FormData();
+    formData.append("file", selectedFile);
+
+    try {
+        const response = await fetch("/predict", {
+            method: "POST",
+            body: formData
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(
+                typeof data.detail === "string"
+                ? data.detail
+                : "Prediction failed."
+            );
+        }
+
+        $("prediction").textContent = displayName(data.class_name);
+        $("confidence").textContent = percent(data.confidence) + " confidence";
+        $("ranking").replaceChildren();
+
+        data.top3.forEach(item => {
+            const rank = document.createElement("div");
+            rank.className = "rank";
+
+            const label = document.createElement("div");
+            label.className = "rank-label";
+
+            const name = document.createElement("span");
+            name.textContent = displayName(item.class_name);
+
+            const score = document.createElement("strong");
+            score.textContent = percent(item.confidence);
+
+            label.append(name, score);
+
+            const track = document.createElement("div");
+            track.className = "track";
+
+            const bar = document.createElement("div");
+            bar.className = "bar";
+            bar.style.width = percent(item.confidence);
+
+            track.appendChild(bar);
+            rank.append(label, track);
+            $("ranking").appendChild(rank);
+        });
+
+        $("latency").textContent =
+            "Model inference: " + data.latency_ms.toFixed(2) +
+            " ms | Total processing: " +
+            data.total_processing_ms.toFixed(2) + " ms";
+
+        $("placeholder").hidden = true;
+        $("results").hidden = false;
+
+    } catch (error) {
+        $("error").textContent = error.message;
+    } finally {
+        $("analyze").disabled = !selectedFile;
+        $("file").disabled = false;
+        $("analyze").textContent = "Identify Landmark";
+    }
+});
+
+initialize();
+</script>
+
+</body>
+</html>
