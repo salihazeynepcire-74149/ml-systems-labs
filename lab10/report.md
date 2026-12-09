@@ -1,4 +1,4 @@
-# Lab 10 - Experimental Report
+﻿# Lab 10 - Experimental Report
 
 **Student:** Saliha Zeynep Cire (74149)
 
@@ -93,9 +93,7 @@ represent different measurement boundaries.
 A GitHub Actions workflow was prepared to verify
 model artifacts and execute automated tests.
 
-Both applications passed their local test suites.
-Remote successful and intentional failure runs
-remain pending.
+Both applications passed local and remote CI tests. The intentional failure experiment was verified on a separate branch.
 
 ## 8. Monitoring and Drift Detection
 
@@ -166,6 +164,6 @@ and statistical drift detection.
 A total of 25 automated tests passed across the
 two applications.
 
-Future work includes verified remote CI execution,
-production monitoring, public deployment and
+Future work includes production monitoring, public deployment and
 automated retraining workflows.
+

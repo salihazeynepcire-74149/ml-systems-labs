@@ -1,4 +1,4 @@
-# Lab 10 - ML Model Deployment and Monitoring
+﻿# Lab 10 - ML Model Deployment and Monitoring
 
 ## Student Information
 
@@ -136,8 +136,7 @@ The GitHub Actions workflow is located at:
 The workflow includes model verification, automated
 testing and artifact upload for both applications.
 
-Local testing is complete. Remote CI verification
-and the intentional failure experiment are pending.
+Local and remote CI testing completed successfully. The intentional failure experiment was also verified.
 
 ## Individual Project
 
@@ -152,10 +151,21 @@ See individual_project/README.md for details.
 - Load testing was completed before monitoring integration.
 - Drift was simulated under controlled conditions.
 - Retraining approval is manual.
-- Remote GitHub Actions execution is not yet verified.
+- GitHub Actions execution verified successfully.
 
 ## Screenshot Evidence
 
 - [API Health Check](screenshots/01_health.png)
 - [Swagger Documentation](screenshots/02_swagger.png)
 - [Miras AI Demonstration](individual_project/screenshots/README.md)
+
+
+## CI Verification Evidence
+
+- [CI Results Report](CI_RESULTS.md)
+- [Successful CI](screenshots/03_ci_results.png)
+- [Intentional Failure](screenshots/03_ci_results.png)
+- [Failure Details](screenshots/04_ci_failure_details.png)
+
+Windows verification: 25/25 automated tests passed.
+
