@@ -1,0 +1,13 @@
+{
+    "model": "SalihaCNN",
+    "device": "CPU",
+    "cpu_threads": 4,
+    "batch_size": 64,
+    "warmup_steps": 5,
+    "profiled_steps": 20,
+    "profiling_duration_seconds": 0.9542934999335557,
+    "mean_profiled_loss": 1.3314681649208069,
+    "top_cpu_operation": "aten::convolution_backward",
+    "top_cpu_self_time_ms": 153.4226599999975,
+    "reported_operator_flops": 7963729920
+}

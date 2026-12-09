@@ -1,0 +1,43 @@
+{
+    "dataset": "Türkiye Tarihi Yerler TTY-20",
+    "number_of_classes": 20,
+    "classes": [
+        "ani_harabeleri",
+        "anitkabir",
+        "aspendos_tiyatrosu",
+        "ayasofya",
+        "bodrum_kalesi",
+        "celsus_kutuphanesi",
+        "dolmabahce_sarayi",
+        "galata_kulesi",
+        "gobeklitepe",
+        "ishak_pasa_sarayi",
+        "kapadokya_peribacalari",
+        "kiz_kulesi",
+        "mevlana_muzesi",
+        "nemrut_dagi",
+        "ortakoy_camii",
+        "pamukkale",
+        "rumeli_hisari",
+        "selimiye_camii",
+        "sultanahmet_camii",
+        "sumela_manastiri"
+    ],
+    "total_images": 4755,
+    "split_sizes": {
+        "train": 3328,
+        "validation": 721,
+        "test": 706
+    },
+    "valid_images": 4755,
+    "valid_counts": {
+        "train": 3328,
+        "validation": 721,
+        "test": 706
+    },
+    "invalid_images": 0,
+    "unique_images": 4755,
+    "duplicate_groups": 0,
+    "cross_split_duplicate_groups": 0,
+    "conflicting_label_groups": 0
+}
