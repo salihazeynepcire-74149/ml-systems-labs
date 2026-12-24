@@ -1,0 +1,241 @@
+model,corruption,severity,class,samples,correct,errors,accuracy,most_confused_with,confusion_count
+Baseline,Gaussian Noise,0.0,ani_harabeleri,38,32,6,0.8421052631578947,nemrut_dagi,6
+Baseline,Gaussian Noise,0.0,anitkabir,38,37,1,0.9736842105263158,kapadokya_peribacalari,1
+Baseline,Gaussian Noise,0.0,aspendos_tiyatrosu,38,34,4,0.8947368421052632,bodrum_kalesi,2
+Baseline,Gaussian Noise,0.0,ayasofya,38,33,5,0.868421052631579,anitkabir,1
+Baseline,Gaussian Noise,0.0,bodrum_kalesi,27,17,10,0.6296296296296297,sumela_manastiri,3
+Baseline,Gaussian Noise,0.0,celsus_kutuphanesi,38,38,0,1.0,,0
+Baseline,Gaussian Noise,0.0,dolmabahce_sarayi,38,36,2,0.9473684210526315,mevlana_muzesi,1
+Baseline,Gaussian Noise,0.0,galata_kulesi,38,34,4,0.8947368421052632,ayasofya,1
+Baseline,Gaussian Noise,0.0,gobeklitepe,38,34,4,0.8947368421052632,nemrut_dagi,2
+Baseline,Gaussian Noise,0.0,ishak_pasa_sarayi,35,28,7,0.8,gobeklitepe,2
+Baseline,Gaussian Noise,0.0,kapadokya_peribacalari,38,36,2,0.9473684210526315,ayasofya,1
+Baseline,Gaussian Noise,0.0,kiz_kulesi,38,31,7,0.8157894736842105,galata_kulesi,2
+Baseline,Gaussian Noise,0.0,mevlana_muzesi,33,23,10,0.696969696969697,selimiye_camii,3
+Baseline,Gaussian Noise,0.0,nemrut_dagi,33,31,2,0.9393939393939394,ani_harabeleri,1
+Baseline,Gaussian Noise,0.0,ortakoy_camii,33,30,3,0.9090909090909091,bodrum_kalesi,1
+Baseline,Gaussian Noise,0.0,pamukkale,38,35,3,0.9210526315789473,anitkabir,2
+Baseline,Gaussian Noise,0.0,rumeli_hisari,38,30,8,0.7894736842105263,bodrum_kalesi,2
+Baseline,Gaussian Noise,0.0,selimiye_camii,38,36,2,0.9473684210526315,nemrut_dagi,1
+Baseline,Gaussian Noise,0.0,sultanahmet_camii,38,35,3,0.9210526315789473,ayasofya,2
+Baseline,Gaussian Noise,0.0,sumela_manastiri,28,24,4,0.8571428571428571,anitkabir,1
+Baseline,Gaussian Noise,0.05,ani_harabeleri,38,27,11,0.7105263157894737,nemrut_dagi,6
+Baseline,Gaussian Noise,0.05,anitkabir,38,37,1,0.9736842105263158,sumela_manastiri,1
+Baseline,Gaussian Noise,0.05,aspendos_tiyatrosu,38,22,16,0.5789473684210527,bodrum_kalesi,5
+Baseline,Gaussian Noise,0.05,ayasofya,38,33,5,0.868421052631579,mevlana_muzesi,2
+Baseline,Gaussian Noise,0.05,bodrum_kalesi,27,15,12,0.5555555555555556,sumela_manastiri,3
+Baseline,Gaussian Noise,0.05,celsus_kutuphanesi,38,35,3,0.9210526315789473,anitkabir,1
+Baseline,Gaussian Noise,0.05,dolmabahce_sarayi,38,32,6,0.8421052631578947,selimiye_camii,3
+Baseline,Gaussian Noise,0.05,galata_kulesi,38,29,9,0.7631578947368421,ayasofya,2
+Baseline,Gaussian Noise,0.05,gobeklitepe,38,30,8,0.7894736842105263,ani_harabeleri,3
+Baseline,Gaussian Noise,0.05,ishak_pasa_sarayi,35,17,18,0.4857142857142857,ani_harabeleri,4
+Baseline,Gaussian Noise,0.05,kapadokya_peribacalari,38,29,9,0.7631578947368421,nemrut_dagi,4
+Baseline,Gaussian Noise,0.05,kiz_kulesi,38,32,6,0.8421052631578947,galata_kulesi,2
+Baseline,Gaussian Noise,0.05,mevlana_muzesi,33,17,16,0.5151515151515151,ayasofya,6
+Baseline,Gaussian Noise,0.05,nemrut_dagi,33,30,3,0.9090909090909091,gobeklitepe,2
+Baseline,Gaussian Noise,0.05,ortakoy_camii,33,29,4,0.8787878787878788,ayasofya,1
+Baseline,Gaussian Noise,0.05,pamukkale,38,34,4,0.8947368421052632,anitkabir,1
+Baseline,Gaussian Noise,0.05,rumeli_hisari,38,30,8,0.7894736842105263,sumela_manastiri,3
+Baseline,Gaussian Noise,0.05,selimiye_camii,38,36,2,0.9473684210526315,sultanahmet_camii,1
+Baseline,Gaussian Noise,0.05,sultanahmet_camii,38,30,8,0.7894736842105263,ayasofya,4
+Baseline,Gaussian Noise,0.05,sumela_manastiri,28,21,7,0.75,ayasofya,2
+Baseline,Gaussian Noise,0.1,ani_harabeleri,38,15,23,0.39473684210526316,nemrut_dagi,10
+Baseline,Gaussian Noise,0.1,anitkabir,38,33,5,0.868421052631579,ayasofya,2
+Baseline,Gaussian Noise,0.1,aspendos_tiyatrosu,38,18,20,0.47368421052631576,anitkabir,4
+Baseline,Gaussian Noise,0.1,ayasofya,38,33,5,0.868421052631579,sultanahmet_camii,2
+Baseline,Gaussian Noise,0.1,bodrum_kalesi,27,2,25,0.07407407407407407,sumela_manastiri,6
+Baseline,Gaussian Noise,0.1,celsus_kutuphanesi,38,18,20,0.47368421052631576,selimiye_camii,13
+Baseline,Gaussian Noise,0.1,dolmabahce_sarayi,38,19,19,0.5,ayasofya,7
+Baseline,Gaussian Noise,0.1,galata_kulesi,38,22,16,0.5789473684210527,ayasofya,4
+Baseline,Gaussian Noise,0.1,gobeklitepe,38,23,15,0.6052631578947368,nemrut_dagi,6
+Baseline,Gaussian Noise,0.1,ishak_pasa_sarayi,35,6,29,0.17142857142857143,nemrut_dagi,7
+Baseline,Gaussian Noise,0.1,kapadokya_peribacalari,38,14,24,0.3684210526315789,nemrut_dagi,12
+Baseline,Gaussian Noise,0.1,kiz_kulesi,38,31,7,0.8157894736842105,rumeli_hisari,2
+Baseline,Gaussian Noise,0.1,mevlana_muzesi,33,7,26,0.21212121212121213,ayasofya,8
+Baseline,Gaussian Noise,0.1,nemrut_dagi,33,30,3,0.9090909090909091,ani_harabeleri,1
+Baseline,Gaussian Noise,0.1,ortakoy_camii,33,22,11,0.6666666666666666,ayasofya,3
+Baseline,Gaussian Noise,0.1,pamukkale,38,26,12,0.6842105263157895,nemrut_dagi,4
+Baseline,Gaussian Noise,0.1,rumeli_hisari,38,21,17,0.5526315789473685,sumela_manastiri,6
+Baseline,Gaussian Noise,0.1,selimiye_camii,38,29,9,0.7631578947368421,sultanahmet_camii,4
+Baseline,Gaussian Noise,0.1,sultanahmet_camii,38,25,13,0.6578947368421053,ayasofya,5
+Baseline,Gaussian Noise,0.1,sumela_manastiri,28,18,10,0.6428571428571429,ayasofya,3
+Baseline,Gaussian Noise,0.2,ani_harabeleri,38,3,35,0.07894736842105263,nemrut_dagi,12
+Baseline,Gaussian Noise,0.2,anitkabir,38,10,28,0.2631578947368421,ayasofya,15
+Baseline,Gaussian Noise,0.2,aspendos_tiyatrosu,38,6,32,0.15789473684210525,ayasofya,11
+Baseline,Gaussian Noise,0.2,ayasofya,38,22,16,0.5789473684210527,sultanahmet_camii,6
+Baseline,Gaussian Noise,0.2,bodrum_kalesi,27,0,27,0.0,galata_kulesi,8
+Baseline,Gaussian Noise,0.2,celsus_kutuphanesi,38,0,38,0.0,ayasofya,17
+Baseline,Gaussian Noise,0.2,dolmabahce_sarayi,38,3,35,0.07894736842105263,ayasofya,15
+Baseline,Gaussian Noise,0.2,galata_kulesi,38,16,22,0.42105263157894735,kiz_kulesi,7
+Baseline,Gaussian Noise,0.2,gobeklitepe,38,18,20,0.47368421052631576,galata_kulesi,7
+Baseline,Gaussian Noise,0.2,ishak_pasa_sarayi,35,0,35,0.0,nemrut_dagi,7
+Baseline,Gaussian Noise,0.2,kapadokya_peribacalari,38,0,38,0.0,sumela_manastiri,14
+Baseline,Gaussian Noise,0.2,kiz_kulesi,38,23,15,0.6052631578947368,galata_kulesi,7
+Baseline,Gaussian Noise,0.2,mevlana_muzesi,33,1,32,0.030303030303030304,ayasofya,14
+Baseline,Gaussian Noise,0.2,nemrut_dagi,33,24,9,0.7272727272727273,gobeklitepe,3
+Baseline,Gaussian Noise,0.2,ortakoy_camii,33,2,31,0.06060606060606061,ayasofya,10
+Baseline,Gaussian Noise,0.2,pamukkale,38,5,33,0.13157894736842105,kiz_kulesi,14
+Baseline,Gaussian Noise,0.2,rumeli_hisari,38,5,33,0.13157894736842105,sumela_manastiri,12
+Baseline,Gaussian Noise,0.2,selimiye_camii,38,11,27,0.2894736842105263,ayasofya,8
+Baseline,Gaussian Noise,0.2,sultanahmet_camii,38,18,20,0.47368421052631576,ayasofya,9
+Baseline,Gaussian Noise,0.2,sumela_manastiri,28,14,14,0.5,ayasofya,6
+Baseline,Gaussian Blur,0.0,ani_harabeleri,38,32,6,0.8421052631578947,nemrut_dagi,6
+Baseline,Gaussian Blur,0.0,anitkabir,38,37,1,0.9736842105263158,kapadokya_peribacalari,1
+Baseline,Gaussian Blur,0.0,aspendos_tiyatrosu,38,34,4,0.8947368421052632,bodrum_kalesi,2
+Baseline,Gaussian Blur,0.0,ayasofya,38,33,5,0.868421052631579,anitkabir,1
+Baseline,Gaussian Blur,0.0,bodrum_kalesi,27,17,10,0.6296296296296297,sumela_manastiri,3
+Baseline,Gaussian Blur,0.0,celsus_kutuphanesi,38,38,0,1.0,,0
+Baseline,Gaussian Blur,0.0,dolmabahce_sarayi,38,36,2,0.9473684210526315,mevlana_muzesi,1
+Baseline,Gaussian Blur,0.0,galata_kulesi,38,34,4,0.8947368421052632,ayasofya,1
+Baseline,Gaussian Blur,0.0,gobeklitepe,38,34,4,0.8947368421052632,nemrut_dagi,2
+Baseline,Gaussian Blur,0.0,ishak_pasa_sarayi,35,28,7,0.8,gobeklitepe,2
+Baseline,Gaussian Blur,0.0,kapadokya_peribacalari,38,36,2,0.9473684210526315,ayasofya,1
+Baseline,Gaussian Blur,0.0,kiz_kulesi,38,31,7,0.8157894736842105,galata_kulesi,2
+Baseline,Gaussian Blur,0.0,mevlana_muzesi,33,23,10,0.696969696969697,selimiye_camii,3
+Baseline,Gaussian Blur,0.0,nemrut_dagi,33,31,2,0.9393939393939394,ani_harabeleri,1
+Baseline,Gaussian Blur,0.0,ortakoy_camii,33,30,3,0.9090909090909091,bodrum_kalesi,1
+Baseline,Gaussian Blur,0.0,pamukkale,38,35,3,0.9210526315789473,anitkabir,2
+Baseline,Gaussian Blur,0.0,rumeli_hisari,38,30,8,0.7894736842105263,bodrum_kalesi,2
+Baseline,Gaussian Blur,0.0,selimiye_camii,38,36,2,0.9473684210526315,nemrut_dagi,1
+Baseline,Gaussian Blur,0.0,sultanahmet_camii,38,35,3,0.9210526315789473,ayasofya,2
+Baseline,Gaussian Blur,0.0,sumela_manastiri,28,24,4,0.8571428571428571,anitkabir,1
+Baseline,Gaussian Blur,1.0,ani_harabeleri,38,24,14,0.631578947368421,nemrut_dagi,7
+Baseline,Gaussian Blur,1.0,anitkabir,38,33,5,0.868421052631579,selimiye_camii,2
+Baseline,Gaussian Blur,1.0,aspendos_tiyatrosu,38,32,6,0.8421052631578947,nemrut_dagi,3
+Baseline,Gaussian Blur,1.0,ayasofya,38,34,4,0.8947368421052632,anitkabir,1
+Baseline,Gaussian Blur,1.0,bodrum_kalesi,27,13,14,0.48148148148148145,kapadokya_peribacalari,5
+Baseline,Gaussian Blur,1.0,celsus_kutuphanesi,38,36,2,0.9473684210526315,ishak_pasa_sarayi,1
+Baseline,Gaussian Blur,1.0,dolmabahce_sarayi,38,26,12,0.6842105263157895,selimiye_camii,5
+Baseline,Gaussian Blur,1.0,galata_kulesi,38,36,2,0.9473684210526315,nemrut_dagi,1
+Baseline,Gaussian Blur,1.0,gobeklitepe,38,31,7,0.8157894736842105,nemrut_dagi,6
+Baseline,Gaussian Blur,1.0,ishak_pasa_sarayi,35,24,11,0.6857142857142857,kapadokya_peribacalari,3
+Baseline,Gaussian Blur,1.0,kapadokya_peribacalari,38,35,3,0.9210526315789473,ayasofya,1
+Baseline,Gaussian Blur,1.0,kiz_kulesi,38,29,9,0.7631578947368421,galata_kulesi,5
+Baseline,Gaussian Blur,1.0,mevlana_muzesi,33,16,17,0.48484848484848486,selimiye_camii,6
+Baseline,Gaussian Blur,1.0,nemrut_dagi,33,28,5,0.8484848484848485,gobeklitepe,3
+Baseline,Gaussian Blur,1.0,ortakoy_camii,33,29,4,0.8787878787878788,celsus_kutuphanesi,1
+Baseline,Gaussian Blur,1.0,pamukkale,38,34,4,0.8947368421052632,nemrut_dagi,2
+Baseline,Gaussian Blur,1.0,rumeli_hisari,38,24,14,0.631578947368421,bodrum_kalesi,3
+Baseline,Gaussian Blur,1.0,selimiye_camii,38,34,4,0.8947368421052632,sultanahmet_camii,2
+Baseline,Gaussian Blur,1.0,sultanahmet_camii,38,36,2,0.9473684210526315,selimiye_camii,2
+Baseline,Gaussian Blur,1.0,sumela_manastiri,28,23,5,0.8214285714285714,anitkabir,1
+Baseline,Gaussian Blur,2.0,ani_harabeleri,38,12,26,0.3157894736842105,nemrut_dagi,24
+Baseline,Gaussian Blur,2.0,anitkabir,38,28,10,0.7368421052631579,selimiye_camii,5
+Baseline,Gaussian Blur,2.0,aspendos_tiyatrosu,38,15,23,0.39473684210526316,nemrut_dagi,15
+Baseline,Gaussian Blur,2.0,ayasofya,38,24,14,0.631578947368421,nemrut_dagi,5
+Baseline,Gaussian Blur,2.0,bodrum_kalesi,27,1,26,0.037037037037037035,nemrut_dagi,13
+Baseline,Gaussian Blur,2.0,celsus_kutuphanesi,38,26,12,0.6842105263157895,selimiye_camii,6
+Baseline,Gaussian Blur,2.0,dolmabahce_sarayi,38,5,33,0.13157894736842105,selimiye_camii,11
+Baseline,Gaussian Blur,2.0,galata_kulesi,38,26,12,0.6842105263157895,selimiye_camii,5
+Baseline,Gaussian Blur,2.0,gobeklitepe,38,30,8,0.7894736842105263,nemrut_dagi,8
+Baseline,Gaussian Blur,2.0,ishak_pasa_sarayi,35,11,24,0.3142857142857143,nemrut_dagi,11
+Baseline,Gaussian Blur,2.0,kapadokya_peribacalari,38,19,19,0.5,nemrut_dagi,15
+Baseline,Gaussian Blur,2.0,kiz_kulesi,38,18,20,0.47368421052631576,nemrut_dagi,10
+Baseline,Gaussian Blur,2.0,mevlana_muzesi,33,7,26,0.21212121212121213,selimiye_camii,10
+Baseline,Gaussian Blur,2.0,nemrut_dagi,33,27,6,0.8181818181818182,gobeklitepe,6
+Baseline,Gaussian Blur,2.0,ortakoy_camii,33,10,23,0.30303030303030304,nemrut_dagi,9
+Baseline,Gaussian Blur,2.0,pamukkale,38,21,17,0.5526315789473685,nemrut_dagi,14
+Baseline,Gaussian Blur,2.0,rumeli_hisari,38,7,31,0.18421052631578946,nemrut_dagi,17
+Baseline,Gaussian Blur,2.0,selimiye_camii,38,28,10,0.7368421052631579,sultanahmet_camii,4
+Baseline,Gaussian Blur,2.0,sultanahmet_camii,38,26,12,0.6842105263157895,nemrut_dagi,5
+Baseline,Gaussian Blur,2.0,sumela_manastiri,28,16,12,0.5714285714285714,nemrut_dagi,7
+Baseline,Brightness,0.5,ani_harabeleri,38,32,6,0.8421052631578947,nemrut_dagi,5
+Baseline,Brightness,0.5,anitkabir,38,37,1,0.9736842105263158,ayasofya,1
+Baseline,Brightness,0.5,aspendos_tiyatrosu,38,36,2,0.9473684210526315,bodrum_kalesi,2
+Baseline,Brightness,0.5,ayasofya,38,34,4,0.8947368421052632,anitkabir,1
+Baseline,Brightness,0.5,bodrum_kalesi,27,17,10,0.6296296296296297,kapadokya_peribacalari,2
+Baseline,Brightness,0.5,celsus_kutuphanesi,38,38,0,1.0,,0
+Baseline,Brightness,0.5,dolmabahce_sarayi,38,33,5,0.868421052631579,galata_kulesi,1
+Baseline,Brightness,0.5,galata_kulesi,38,32,6,0.8421052631578947,selimiye_camii,2
+Baseline,Brightness,0.5,gobeklitepe,38,35,3,0.9210526315789473,nemrut_dagi,2
+Baseline,Brightness,0.5,ishak_pasa_sarayi,35,28,7,0.8,gobeklitepe,2
+Baseline,Brightness,0.5,kapadokya_peribacalari,38,35,3,0.9210526315789473,nemrut_dagi,2
+Baseline,Brightness,0.5,kiz_kulesi,38,30,8,0.7894736842105263,galata_kulesi,2
+Baseline,Brightness,0.5,mevlana_muzesi,33,21,12,0.6363636363636364,selimiye_camii,5
+Baseline,Brightness,0.5,nemrut_dagi,33,28,5,0.8484848484848485,gobeklitepe,2
+Baseline,Brightness,0.5,ortakoy_camii,33,29,4,0.8787878787878788,celsus_kutuphanesi,1
+Baseline,Brightness,0.5,pamukkale,38,35,3,0.9210526315789473,anitkabir,1
+Baseline,Brightness,0.5,rumeli_hisari,38,27,11,0.7105263157894737,sumela_manastiri,3
+Baseline,Brightness,0.5,selimiye_camii,38,36,2,0.9473684210526315,nemrut_dagi,1
+Baseline,Brightness,0.5,sultanahmet_camii,38,33,5,0.868421052631579,ayasofya,3
+Baseline,Brightness,0.5,sumela_manastiri,28,22,6,0.7857142857142857,aspendos_tiyatrosu,2
+Baseline,Brightness,0.75,ani_harabeleri,38,32,6,0.8421052631578947,nemrut_dagi,5
+Baseline,Brightness,0.75,anitkabir,38,37,1,0.9736842105263158,kapadokya_peribacalari,1
+Baseline,Brightness,0.75,aspendos_tiyatrosu,38,35,3,0.9210526315789473,bodrum_kalesi,2
+Baseline,Brightness,0.75,ayasofya,38,33,5,0.868421052631579,anitkabir,1
+Baseline,Brightness,0.75,bodrum_kalesi,27,17,10,0.6296296296296297,sumela_manastiri,3
+Baseline,Brightness,0.75,celsus_kutuphanesi,38,38,0,1.0,,0
+Baseline,Brightness,0.75,dolmabahce_sarayi,38,36,2,0.9473684210526315,galata_kulesi,1
+Baseline,Brightness,0.75,galata_kulesi,38,34,4,0.8947368421052632,ayasofya,1
+Baseline,Brightness,0.75,gobeklitepe,38,34,4,0.8947368421052632,nemrut_dagi,2
+Baseline,Brightness,0.75,ishak_pasa_sarayi,35,27,8,0.7714285714285715,gobeklitepe,2
+Baseline,Brightness,0.75,kapadokya_peribacalari,38,37,1,0.9736842105263158,ayasofya,1
+Baseline,Brightness,0.75,kiz_kulesi,38,31,7,0.8157894736842105,galata_kulesi,2
+Baseline,Brightness,0.75,mevlana_muzesi,33,22,11,0.6666666666666666,selimiye_camii,4
+Baseline,Brightness,0.75,nemrut_dagi,33,29,4,0.8787878787878788,gobeklitepe,2
+Baseline,Brightness,0.75,ortakoy_camii,33,29,4,0.8787878787878788,celsus_kutuphanesi,1
+Baseline,Brightness,0.75,pamukkale,38,35,3,0.9210526315789473,anitkabir,1
+Baseline,Brightness,0.75,rumeli_hisari,38,29,9,0.7631578947368421,anitkabir,2
+Baseline,Brightness,0.75,selimiye_camii,38,36,2,0.9473684210526315,nemrut_dagi,1
+Baseline,Brightness,0.75,sultanahmet_camii,38,35,3,0.9210526315789473,ayasofya,2
+Baseline,Brightness,0.75,sumela_manastiri,28,25,3,0.8928571428571429,anitkabir,1
+Baseline,Brightness,1.0,ani_harabeleri,38,32,6,0.8421052631578947,nemrut_dagi,6
+Baseline,Brightness,1.0,anitkabir,38,37,1,0.9736842105263158,kapadokya_peribacalari,1
+Baseline,Brightness,1.0,aspendos_tiyatrosu,38,34,4,0.8947368421052632,bodrum_kalesi,2
+Baseline,Brightness,1.0,ayasofya,38,33,5,0.868421052631579,anitkabir,1
+Baseline,Brightness,1.0,bodrum_kalesi,27,17,10,0.6296296296296297,sumela_manastiri,3
+Baseline,Brightness,1.0,celsus_kutuphanesi,38,38,0,1.0,,0
+Baseline,Brightness,1.0,dolmabahce_sarayi,38,36,2,0.9473684210526315,mevlana_muzesi,1
+Baseline,Brightness,1.0,galata_kulesi,38,34,4,0.8947368421052632,ayasofya,1
+Baseline,Brightness,1.0,gobeklitepe,38,34,4,0.8947368421052632,nemrut_dagi,2
+Baseline,Brightness,1.0,ishak_pasa_sarayi,35,28,7,0.8,gobeklitepe,2
+Baseline,Brightness,1.0,kapadokya_peribacalari,38,36,2,0.9473684210526315,ayasofya,1
+Baseline,Brightness,1.0,kiz_kulesi,38,31,7,0.8157894736842105,galata_kulesi,2
+Baseline,Brightness,1.0,mevlana_muzesi,33,23,10,0.696969696969697,selimiye_camii,3
+Baseline,Brightness,1.0,nemrut_dagi,33,31,2,0.9393939393939394,ani_harabeleri,1
+Baseline,Brightness,1.0,ortakoy_camii,33,30,3,0.9090909090909091,bodrum_kalesi,1
+Baseline,Brightness,1.0,pamukkale,38,35,3,0.9210526315789473,anitkabir,2
+Baseline,Brightness,1.0,rumeli_hisari,38,30,8,0.7894736842105263,bodrum_kalesi,2
+Baseline,Brightness,1.0,selimiye_camii,38,36,2,0.9473684210526315,nemrut_dagi,1
+Baseline,Brightness,1.0,sultanahmet_camii,38,35,3,0.9210526315789473,ayasofya,2
+Baseline,Brightness,1.0,sumela_manastiri,28,24,4,0.8571428571428571,anitkabir,1
+Baseline,Brightness,1.25,ani_harabeleri,38,31,7,0.8157894736842105,nemrut_dagi,6
+Baseline,Brightness,1.25,anitkabir,38,37,1,0.9736842105263158,ishak_pasa_sarayi,1
+Baseline,Brightness,1.25,aspendos_tiyatrosu,38,34,4,0.8947368421052632,bodrum_kalesi,2
+Baseline,Brightness,1.25,ayasofya,38,33,5,0.868421052631579,anitkabir,1
+Baseline,Brightness,1.25,bodrum_kalesi,27,19,8,0.7037037037037037,kapadokya_peribacalari,2
+Baseline,Brightness,1.25,celsus_kutuphanesi,38,38,0,1.0,,0
+Baseline,Brightness,1.25,dolmabahce_sarayi,38,37,1,0.9736842105263158,galata_kulesi,1
+Baseline,Brightness,1.25,galata_kulesi,38,35,3,0.9210526315789473,ayasofya,1
+Baseline,Brightness,1.25,gobeklitepe,38,34,4,0.8947368421052632,nemrut_dagi,2
+Baseline,Brightness,1.25,ishak_pasa_sarayi,35,28,7,0.8,gobeklitepe,2
+Baseline,Brightness,1.25,kapadokya_peribacalari,38,36,2,0.9473684210526315,ayasofya,1
+Baseline,Brightness,1.25,kiz_kulesi,38,31,7,0.8157894736842105,ortakoy_camii,3
+Baseline,Brightness,1.25,mevlana_muzesi,33,24,9,0.7272727272727273,anitkabir,2
+Baseline,Brightness,1.25,nemrut_dagi,33,31,2,0.9393939393939394,ani_harabeleri,1
+Baseline,Brightness,1.25,ortakoy_camii,33,29,4,0.8787878787878788,bodrum_kalesi,1
+Baseline,Brightness,1.25,pamukkale,38,35,3,0.9210526315789473,anitkabir,1
+Baseline,Brightness,1.25,rumeli_hisari,38,28,10,0.7368421052631579,sumela_manastiri,3
+Baseline,Brightness,1.25,selimiye_camii,38,36,2,0.9473684210526315,nemrut_dagi,1
+Baseline,Brightness,1.25,sultanahmet_camii,38,34,4,0.8947368421052632,ayasofya,3
+Baseline,Brightness,1.25,sumela_manastiri,28,24,4,0.8571428571428571,nemrut_dagi,2
+Baseline,Brightness,1.5,ani_harabeleri,38,30,8,0.7894736842105263,nemrut_dagi,6
+Baseline,Brightness,1.5,anitkabir,38,36,2,0.9473684210526315,ayasofya,1
+Baseline,Brightness,1.5,aspendos_tiyatrosu,38,33,5,0.868421052631579,bodrum_kalesi,3
+Baseline,Brightness,1.5,ayasofya,38,33,5,0.868421052631579,anitkabir,1
+Baseline,Brightness,1.5,bodrum_kalesi,27,16,11,0.5925925925925926,kapadokya_peribacalari,3
+Baseline,Brightness,1.5,celsus_kutuphanesi,38,38,0,1.0,,0
+Baseline,Brightness,1.5,dolmabahce_sarayi,38,35,3,0.9210526315789473,galata_kulesi,1
+Baseline,Brightness,1.5,galata_kulesi,38,35,3,0.9210526315789473,kiz_kulesi,1
+Baseline,Brightness,1.5,gobeklitepe,38,32,6,0.8421052631578947,nemrut_dagi,4
+Baseline,Brightness,1.5,ishak_pasa_sarayi,35,24,11,0.6857142857142857,ayasofya,2
+Baseline,Brightness,1.5,kapadokya_peribacalari,38,32,6,0.8421052631578947,nemrut_dagi,4
+Baseline,Brightness,1.5,kiz_kulesi,38,31,7,0.8157894736842105,galata_kulesi,2
+Baseline,Brightness,1.5,mevlana_muzesi,33,26,7,0.7878787878787878,selimiye_camii,2
+Baseline,Brightness,1.5,nemrut_dagi,33,32,1,0.9696969696969697,ani_harabeleri,1
+Baseline,Brightness,1.5,ortakoy_camii,33,28,5,0.8484848484848485,dolmabahce_sarayi,2
+Baseline,Brightness,1.5,pamukkale,38,28,10,0.7368421052631579,anitkabir,4
+Baseline,Brightness,1.5,rumeli_hisari,38,22,16,0.5789473684210527,sumela_manastiri,5
+Baseline,Brightness,1.5,selimiye_camii,38,35,3,0.9210526315789473,sultanahmet_camii,2
+Baseline,Brightness,1.5,sultanahmet_camii,38,33,5,0.868421052631579,selimiye_camii,2
+Baseline,Brightness,1.5,sumela_manastiri,28,24,4,0.8571428571428571,nemrut_dagi,3

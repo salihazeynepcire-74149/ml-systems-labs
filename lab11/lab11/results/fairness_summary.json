@@ -1,0 +1,60 @@
+{
+    "student_id": 74149,
+    "dataset": "Adult",
+    "train_samples": 34164,
+    "test_samples": 14653,
+    "mitigation": "Intersectional reweighting",
+    "sensitive_predictors_excluded": [
+        "sex",
+        "race"
+    ],
+    "minimum_weight": 0.699560582926532,
+    "maximum_weight": 4.59190889854104,
+    "mean_weight": 1.0,
+    "overall": [
+        {
+            "model": "Baseline",
+            "accuracy": 0.8559339384426398,
+            "f1": 0.6652925321071825
+        },
+        {
+            "model": "Reweighted",
+            "accuracy": 0.8466525626151641,
+            "f1": 0.6356413166855845
+        }
+    ],
+    "fairness": [
+        {
+            "model": "Baseline",
+            "attribute": "race",
+            "demographic_parity_difference": 0.13921847808890997,
+            "TPR_difference": 0.28054298642533937,
+            "FPR_difference": 0.045405546663182306,
+            "equalized_odds_difference": 0.28054298642533937
+        },
+        {
+            "model": "Baseline",
+            "attribute": "sex",
+            "demographic_parity_difference": 0.1792273639427381,
+            "TPR_difference": 0.10104806779526299,
+            "FPR_difference": 0.07416102670006323,
+            "equalized_odds_difference": 0.10104806779526299
+        },
+        {
+            "model": "Reweighted",
+            "attribute": "race",
+            "demographic_parity_difference": 0.1252438960080156,
+            "TPR_difference": 0.416289592760181,
+            "FPR_difference": 0.039115326821938384,
+            "equalized_odds_difference": 0.416289592760181
+        },
+        {
+            "model": "Reweighted",
+            "attribute": "sex",
+            "demographic_parity_difference": 0.0912124194245042,
+            "TPR_difference": 0.13848006773885668,
+            "FPR_difference": 0.016015967392218736,
+            "equalized_odds_difference": 0.13848006773885668
+        }
+    ]
+}

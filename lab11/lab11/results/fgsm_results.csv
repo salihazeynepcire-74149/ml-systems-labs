@@ -1,0 +1,13 @@
+model,epsilon,correct,test_samples,accuracy_percent
+Baseline,0.0,9230,10000,92.30000000000001
+Baseline,0.01,7933,10000,79.33
+Baseline,0.02,6565,10000,65.64999999999999
+Baseline,0.03,5560,10000,55.60000000000001
+Baseline,0.05,4333,10000,43.33
+Baseline,0.1,2944,10000,29.439999999999998
+Adversarially Trained,0.0,9189,10000,91.89
+Adversarially Trained,0.01,8497,10000,84.97
+Adversarially Trained,0.02,7943,10000,79.43
+Adversarially Trained,0.03,7432,10000,74.32
+Adversarially Trained,0.05,6568,10000,65.68
+Adversarially Trained,0.1,4587,10000,45.87

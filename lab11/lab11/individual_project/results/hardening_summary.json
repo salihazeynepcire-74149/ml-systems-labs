@@ -1,0 +1,16 @@
+{
+    "student_id": 74149,
+    "project": "Miras AI",
+    "mitigation": "Gaussian noise augmentation",
+    "training_epochs": 3,
+    "selected_epoch": 3,
+    "learning_rate": 0.0001,
+    "test_samples": 706,
+    "baseline_clean_accuracy": 0.8937677053824362,
+    "hardened_clean_accuracy": 0.9022662889518414,
+    "clean_change_pp": 0.8498583569405138,
+    "baseline_noise_020_accuracy": 0.24362606232294617,
+    "hardened_noise_020_accuracy": 0.7464589235127479,
+    "noise_improvement_pp": 50.28328611898017,
+    "checkpoint_size_mb": 6.277851
+}

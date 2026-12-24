@@ -1,0 +1,14 @@
+{
+    "student_id": 74149,
+    "seed": 42,
+    "training_epsilon": 0.03,
+    "epochs": 3,
+    "learning_rate": 0.0001,
+    "clean_fraction": 0.5,
+    "adversarial_fraction": 0.5,
+    "baseline_clean_accuracy_percent": 92.30000000000001,
+    "defended_clean_accuracy_percent": 91.89,
+    "clean_accuracy_change_pp": -0.4100000000000108,
+    "robust_improvement_at_003_pp": 18.719999999999985,
+    "robust_improvement_at_005_pp": 22.35000000000001
+}

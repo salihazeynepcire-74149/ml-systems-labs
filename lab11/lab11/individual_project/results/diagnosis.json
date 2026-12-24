@@ -1,0 +1,10 @@
+{
+    "student_id": 74149,
+    "project": "Miras AI",
+    "selection_split": "validation",
+    "clean_accuracy": 0.8793342579750347,
+    "worst_corruption": "Gaussian Noise",
+    "worst_severity": 0.2,
+    "worst_accuracy": 0.2510402219140083,
+    "accuracy_drop_pp": 62.82940360610264
+}
